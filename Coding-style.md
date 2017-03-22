@@ -1,0 +1,68 @@
+PaGMO requires minimum C++14 and was coded around the idea of exploiting the new
+feature offered by this standard. So, when you code a part of PaGMO, consider all the new
+possibilities that this standard introduced.
+
+Class style
+-----------
+In general, whenever possible, follow the rule of 5/3/0: http://en.cppreference.com/w/cpp/language/rule_of_three. As a rule of thumb, if a class does not need special constructors, destructor or assignment operators, none should be implemented. If, however, at least one of them needs to have a non-default implementation, all 5 should be explicitly declared and defined (using the ``default`` keyword as appropriate). Constructors other than the default, move and copy constructors should be marked as ```explicit```.
+
+Parenthesis style
+-----------------
+Where should one put the curly braces? As a general rule, curly braces should always go "alone" in one line for
+classes, structs methods and functions. Empty methods that can have the open/closed curly brace after their declaration. 
+
+Which and how many headers?
+---------------------------
+Remember the following fundamental rule:
+* If you introduce in a file my_file.hpp a symbol defined elsewhere (a class, a function a struct, anything with a name) you must also add the header where the symbol is defined to the include list on top of the file. Regardless of whether some other headers is already including it indirectly.
+* If you remove in a file my_file.hpp a symbol defined elsewhere (a class, a function a struct, anything with a name) you must also remove the header where the symbol is defined to the include list on top of the file.  
+* First list the system <> headers, then the project "".
+* Headers must be always included in alphabetical order
+
+Tests
+-----
+Every new class must be paralleled by a new test file in the folder tests. Any new method or feature must 
+be paralleled with a new test in the corresponding file in the folder tests.
+
+Banned habits
+-------------
+
+The following habits, are banned from PaGMO:
+
+ * Camel Case naming
+ * use of tabs 
+ * ```using std;```
+
+Example Class:
+--------------
+
+```c++
+#include <random>
+#include <vector>
+class A 
+{
+public:
+    // default constructor
+    A() = default;
+    // constructor from int
+    explicit A(int a) : m_data(a) {};
+    // copy constructor
+    A(const A &other) = default;
+    // move constructor
+    A(A &&other) = default;
+    // copy assignment
+    A &operator=(const A &) = default;
+    // move assignment
+    A &operator=(A &&) = default;
+    const int& get_data()
+    {
+        return m_data;
+    }
+    void compute(const std::vector<double> &x)
+    {
+        for (const auto &item : x) {
+            item = 0;
+        }
+    }
+};
+```
