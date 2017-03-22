@@ -3,7 +3,11 @@ possibilities that this standard introduced.
 
 Code formatting
 ---------------
-All code in PaGMO is formatting using clang-format
+All code in PaGMO must be formatted using clang-format. So you are not allowed to decide on stuff like spaces or tabs, where do I like my curly braces etc. Everything is decided for you by clang-format
+
+While developing use this line to format your code before committing. (use it from the pagmo2 dir)
+
+```git ls-files | grep -E "\.(in|h|hpp|cpp)$" | grep -vE "external" | xargs clang-format -i```
 
 Class style
 -----------
