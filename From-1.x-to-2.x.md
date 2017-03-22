@@ -1,7 +1,7 @@
 # Motivations for a PaGMO 2.0
-PaGMO 1.x development started in 2010 and the code basis quickly grew in the following years to a point where it soon became difficult to maintain. Besides, since it was created, a significant change in the c++ language happened: C++11(++14). As a consequence it became suddenly clear that a complete rewrite of the code was necessary, giving us the chance to also rethink the whole API. 
+PaGMO 1.x development started in 2010 and the code basis quickly grew in the following years to a point where it soon became difficult to maintain. Besides, since it was created, a significant change in the c++ language happened: C++11. As a consequence it became suddenly clear that a complete rewrite of the code was necessary, giving us the chance to also rethink the whole API. 
 
-To summarize, PaGMO 1.x was (is?):
+To summarize, PaGMO 1.x was:
 
  * Difficult to maintain 
  * Difficult to further develop
@@ -12,7 +12,7 @@ To summarize, PaGMO 1.x was (is?):
 while PaGMO 2.0 will be (is?):
 
  * Offering an improved API to the user
- * Coded in C++14
+ * Coded in modern C++11 (with element of C++14/C++17)
  * Easy to extend
  * Covered by unit tests to the largest possible extent
  * Using continuous integration CI in linux and windows from the very beginning (gcc, clang and MSVC compilers)
