@@ -85,3 +85,16 @@ A good example of the correct use of namespaces in C++ is the C++ Standard Libra
 
 # Keep python and c++ API as similar as possible
 While In PaGMO 1.x we developed in c++ without caring what the python API would then look like, PaGMO 2.x was developed as to keep c++ and python API as similar as possible. This means, for example, that when python makes copies so does c++ (except when performance critical): the use of const ref semantics in return value was thus reduced and several other c++ programming choice were made in this perspective.
+
+# Why should I move to PaGMO 2.0?
+
+ * The old pagmo 1.0 will no longer be supported / maintained
+ * PaGMO 2.0 installation process is less painful (pip install pygmo in python or just use the headers, no library in c++)
+ * PaGMO algorithms now all have a get_log() allowing to look what happens during evolves
+ * pygmo 2.0 multiprocessing works in windows, linux and osx
+ * slowly all features in PaGMO 1.0 will also be available in PaGMO 2.0 (help to implement/transfer them is always wanted)
+ * You can implement problems and algorithms in python and be sure not to create nasty crashes with meta-problems / meta-algorithms
+ * pagmo 2.0 uses a superior continuous integration chain ensuring compilation and unit tests pass in all platforms (64-32 bits) win linux osx
+ * You can now implement gradients and hessians for your problem and have pagmo pass the information to the algorithm that care.
+ * Thanks to dill you can define problems in one machine and send them around in a cluster.
+ * Documentation is kept up to date and is more complete.
