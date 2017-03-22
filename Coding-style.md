@@ -1,15 +1,13 @@
-PaGMO requires minimum C++14 and was coded around the idea of exploiting the new
-feature offered by this standard. So, when you code a part of PaGMO, consider all the new
+Developing for PaGMO requires minimum a C++11 compiler. The code basis was coded around the idea of exploiting the new feature offered by this standard. So, when you code a part of PaGMO, consider all the new
 possibilities that this standard introduced.
+
+Code formatting
+---------------
+All code in PaGMO is formatting using clang-format
 
 Class style
 -----------
 In general, whenever possible, follow the rule of 5/3/0: http://en.cppreference.com/w/cpp/language/rule_of_three. As a rule of thumb, if a class does not need special constructors, destructor or assignment operators, none should be implemented. If, however, at least one of them needs to have a non-default implementation, all 5 should be explicitly declared and defined (using the ``default`` keyword as appropriate). Constructors other than the default, move and copy constructors should be marked as ```explicit```.
-
-Parenthesis style
------------------
-Where should one put the curly braces? As a general rule, curly braces should always go "alone" in one line for
-classes, structs methods and functions. Empty methods that can have the open/closed curly brace after their declaration. 
 
 Which and how many headers?
 ---------------------------
