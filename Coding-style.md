@@ -32,7 +32,6 @@ Banned habits
 The following habits, are banned from PaGMO:
 
  * Camel Case naming
- * use of tabs 
  * ```using std;```
 
 Example Class:
