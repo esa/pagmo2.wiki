@@ -75,9 +75,6 @@ struct null_algorithm
         void serialize(Archive &ar){}
 };
 ```
-# Less boost and more c++14
-We decided to reduce the use of boost libraries to the bare minimum using the c++14 standard library and the available header's only projects such as pybind11 (substituting boost_python) and cereal (substituting boost serialization). To compile a PaGMO program does now not require to have boost in the system. Lighter dependencies are still needed.
-
 # A header only library
 PaGMO is an open source project and makes use of quite some templates, as a consequence getting rid of the library complexity seemed like an obvious choice. Once again compile time is thus increased for the user, but we deemed this as an appropriate cost to pay.
 
