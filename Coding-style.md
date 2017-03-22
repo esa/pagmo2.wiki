@@ -1,13 +1,17 @@
 Developing for PaGMO requires minimum a C++11 compiler. The code basis was coded around the idea of exploiting the new feature offered by this standard. So, when you code a part of PaGMO, consider all the new
 possibilities that this standard introduced.
 
-Code formatting
----------------
+Code formatting (C++)
+---------------------
 All code in PaGMO must be formatted using clang-format. So you are not allowed to decide on stuff like spaces or tabs, where do I like my curly braces etc. Everything is decided for you by clang-format
 
 While developing use this line to format your code before committing. (use it from the pagmo2 dir)
 
 ```git ls-files | grep -E "\.(in|h|hpp|cpp)$" | grep -vE "external" | xargs clang-format -i```
+
+Code formatting (Python)
+------------------------
+The python code in pygmo follows the PEP8 standard
 
 Class style
 -----------
