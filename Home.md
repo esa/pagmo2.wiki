@@ -2,7 +2,9 @@
 
 <img src="http://www.valltechnologies.com/wp-content/uploads/2015/10/network.png" width="200" />
 
-# Welcome to the new pagmo
+# Welcome to the new pagmo!
+
+We decided a few years back that pagmo code was growing out of control and was unmanageable. In June 2016 we finally found time and strength to redesign from scratch the whole code taking care from the beginning to seemingly unimportant issues such as continuous integration (osx, linux and win, 32/64)
 
 # Code formatting
 
