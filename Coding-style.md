@@ -65,7 +65,7 @@ public:
     }
     void compute(const std::vector<double> &x)
     {
-        for (const auto &item : x) {
+        for (auto &item : x) {
             item = 0;
         }
     }
