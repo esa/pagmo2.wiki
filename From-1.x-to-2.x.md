@@ -7,6 +7,7 @@ To summarize, PaGMO 1.x was (is?):
  * Difficult to further develop
  * Based on an old C++ style
  * Based on a not-up-to-our-standard software engineering infrastructure
+ * Full of bugs
 
 while PaGMO 2.0 will be (is?):
 
