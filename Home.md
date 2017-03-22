@@ -13,7 +13,7 @@ While developing use this line to format your code before committing. (use it fr
  * use the expose_meta_problem helper function in core.cpp to expose your meta, example for translate: https://github.com/esa/pagmo2/blob/master/pygmo/core.cpp#L618
  * add the relative patch lines here: https://github.com/esa/pagmo2/blob/master/pygmo/_patch_problem.py
 
-# Why should I use PaGMO 2.0?
+# Why should I move to PaGMO 2.0?
 
  * The old pagmo 1.0 will no longer be supported / maintained
  * PaGMO 2.0 installation process is less painful (pip install pygmo in python or just use the headers, no library in c++)
