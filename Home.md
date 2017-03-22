@@ -4,7 +4,7 @@
 
 # Welcome to the new pagmo!
 
-We decided a few years back that pagmo code was growing out of control and was unmanageable. In June 2016 we finally found time and strength to redesign from scratch the whole code taking care from the beginning to seemingly unimportant issues such as continuous integration (osx, linux and win, 32/64)
+We decided a few years back that pagmo code was growing out of control and was unmanageable. In June 2016 we finally found time and strength to redesign from scratch the whole code taking care from the beginning of seemingly unimportant issues such as a) continuous integration (osx, linux and win, 32/64), b) unit testing and c) code format.
 
 # Code formatting
 
