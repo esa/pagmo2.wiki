@@ -1,3 +1,5 @@
+![](https://media.licdn.com/mpr/mpr/p/1/005/084/25c/07e0c4d.jpg)
+
 # Motivations for a PaGMO 2.0
 PaGMO 1.x development started in 2010 and the code basis quickly grew in the following years to a point where it soon became difficult to maintain. Besides, since it was created, a significant change in the c++ language happened: C++11. As a consequence it became suddenly clear that a complete rewrite of the code was necessary, giving us the chance to also rethink the whole API. 
 
