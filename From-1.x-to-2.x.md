@@ -12,7 +12,7 @@ To summarize, PaGMO 1.x was:
 while PaGMO 2.0 will be (is?):
 
  * Offering an improved API to the user
- * Coded in modern C++11 (with element of C++14/C++17)
+ * Coded in modern C++11 (with elements of C++14/C++17)
  * Easy to extend
  * Covered by unit tests to the largest possible extent
  * Using continuous integration CI in linux and windows from the very beginning (gcc, clang and MSVC compilers)
