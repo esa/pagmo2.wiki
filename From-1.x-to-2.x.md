@@ -11,13 +11,13 @@ To summarize, PaGMO 1.x was:
  * Based on a not-up-to-our-standard software engineering infrastructure
  * Full of bugs
 
-while PaGMO 2.0 will be (is?):
+while PaGMO 2.0 is:
 
- * Offering an improved API to the user
  * Coded in modern C++11 (with elements of C++14/C++17)
  * Easy to extend
  * Covered by unit tests to the largest possible extent
  * Using continuous integration CI in linux and windows from the very beginning (gcc, clang and MSVC compilers)
+ * Offering a superior python experience when it comes to implementing UDAs and UDPs (user-defined problems and user-defined algorithms)
 
 In the following section we list the main differences in the overall design of the code base stemming from the above discussion.
 
