@@ -1,3 +1,5 @@
+![](http://www.doolwind.com/images/blog/comic/comic-05.jpg)
+
 Developing for PaGMO requires minimum a C++11 compiler. The code basis was coded around the idea of exploiting the new feature offered by this standard. So, when you code a part of PaGMO, consider all the new
 possibilities that this standard introduced.
 
