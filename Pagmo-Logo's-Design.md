@@ -10,11 +10,11 @@
 
 <table>
 <tr>
-<td><img src=”images/pygmo_logo_v0.png” /></td>
-<td><img src=”../images/pygmo_logo_v0.png” /></td>
+<td><img src=”https://github.com/esa/pagmo2/wiki/images/pygmo_logo_v0.png” /></td>
+<td><img src=”https://github.com/esa/pagmo2/wiki/images/pygmo_logo_v0.png” /></td>
 </tr>
 <tr>
-<td><img src=”../images/pygmo_logo_v0.png” /></td>
-<td><img src=”../images/pygmo_logo_v0.png” /></td>
+<td><img src=”https://github.com/esa/pagmo2/wiki/images/pygmo_logo_v0.png” /></td>
+<td><img src=”https://github.com/esa/pagmo2/wiki/images/pygmo_logo_v0.png” /></td>
 </tr>
 </table>
