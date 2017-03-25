@@ -22,7 +22,7 @@ while PaGMO 2.0 is:
 In the following section we list the main differences in the overall design of the code base stemming from the above discussion.
 
 # Type Erasure
-In PaGMO 2.x the polymorphic behavior of objects, e.g. a mathematical programming problem or an evolutionary algorithm, is achieved using the technique called type-erasure. The reason behind this choice is to free the user from the need to use / understand pointer semantics and clone methods. Let us see this as a concrete example from the user point of view. Lets create an std::vector of algorithms:
+In PaGMO 2.x the polymorphic behavior of objects, e.g. a mathematical programming problem or an evolutionary algorithm, is achieved using the technique called type-erasure. The reason behind this choice is to free the user from the need to use / understand pointer semantics and clone methods. Let us see this as a concrete example from the user point of view. Lets create an ``std::vector`` of algorithms:
 * PaGMO 1.x: 
 
 ```c++
@@ -35,10 +35,10 @@ algos.push_back(algorithm::base_ptr(new de(gen,0.9,0.9,3)));
 ```c++
 using namespace pagmo;
 std::vector<algorithm> algos;
-algos.push_back(algorithm{de(gen,0.9,0.9,3)});
+algos.emplace_back(de{gen,0.9,0.9,3});
 ```
 
-The new syntax (curly braces apart) makes use of the class pagmo::algorithm to erase the type of pagmo::de. In PaGMO 2.x any user developed algorithm (UDA) can be seen having the same type: algorithm. The same holds for other polymorphic classes: how cool is that :) !
+The new syntax (curly braces apart) makes use of the class ``pagmo::algorithm`` to erase the type of ``pagmo::de``. In PaGMO 2.x any user developed algorithm (UDA) can be seen having the same type: algorithm. The same holds for other polymorphic classes: how cool is that :) !
 
 This comes, of course, at a cost which, though, is not "paid" by the user: the code implementing polymorphism is somehow less intuitive as we are not using familiar concepts such as inheritance. The type-erasure technique we used is similar to what, in C++17, will be the std::any functionality, to which we added several features specific to our application.
 
