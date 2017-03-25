@@ -73,5 +73,7 @@ public:
             item = 0;
         }
     }
+private:
+    int m_data;
 };
 ```
