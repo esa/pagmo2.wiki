@@ -1,3 +1,5 @@
+We asked a professional designer to help with the creation of a new branding for pagmo. These pages contain the iterations made on the proposal to reach the final result.
+
 # Fabio Annecchini's preliminary Logo proposals
 
 <img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v0.png" width="300" />
