@@ -7,6 +7,12 @@
 <img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v4.png" width="300" />
 <img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v5.png" width="300" />
 <img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v6.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v7.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v8.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v9.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v10.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v11.png" width="300" />
+
 
 # Some classical icons related to Pagmo
 
