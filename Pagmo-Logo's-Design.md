@@ -10,7 +10,7 @@
 
 <table>
 <tr>
-<td><img src=”../images/pygmo_logo_v0.png” /></td>
+<td><img src=”images/pygmo_logo_v0.png” /></td>
 <td><img src=”../images/pygmo_logo_v0.png” /></td>
 </tr>
 <tr>
