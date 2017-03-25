@@ -11,6 +11,8 @@ While developing use this line to format your code before committing. (use it fr
 
 ```git ls-files | grep -E "\.(in|h|hpp|cpp)$" | grep -vE "external" | xargs clang-format -i```
 
+Alternatively, clang-format is supported as a plugin by many modern editors (e.g., Sublime, Atom, VS Code, etc.).
+
 Code formatting (Python)
 ------------------------
 The python code in pygmo follows the PEP8 standard
@@ -24,8 +26,8 @@ Which and how many headers?
 Remember the following fundamental rule:
 * If you introduce in a file my_file.hpp a symbol defined elsewhere (a class, a function a struct, anything with a name) you must also add the header where the symbol is defined to the include list on top of the file. Regardless of whether some other headers is already including it indirectly.
 * If you remove in a file my_file.hpp a symbol defined elsewhere (a class, a function a struct, anything with a name) you must also remove the header where the symbol is defined to the include list on top of the file.  
-* First list the system <> headers, then the project "".
-* Headers must be always included in alphabetical order
+* First list the system headers, then the project headers.
+* Headers must be always included in alphabetical order (clang-format will take care of this for you).
 
 Tests
 -----
@@ -71,5 +73,7 @@ public:
             item = 0;
         }
     }
+private:
+    int m_data = 0;
 };
 ```
