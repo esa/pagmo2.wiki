@@ -1,4 +1,9 @@
-# Preliminary Logo proposals
+# Best three selected
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_02.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_05.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_12.png" width="300" />
+
+# First Logo proposals
 
 <img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_02.png" width="300" />
 <img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_03.png" width="300" />
