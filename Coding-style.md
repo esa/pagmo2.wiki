@@ -74,6 +74,6 @@ public:
         }
     }
 private:
-    int m_data;
+    int m_data = 0;
 };
 ```
