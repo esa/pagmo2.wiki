@@ -1,5 +1,6 @@
 # Preliminary Logo proposals
 
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_02.png" width="300" />
 <img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_03.png" width="300" />
 <img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_04.png" width="300" />
 <img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_05.png" width="300" />
@@ -10,9 +11,6 @@
 <img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_10.png" width="300" />
 <img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_11.png" width="300" />
 <img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_12.png" width="300" />
-<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_13.png" width="300" />
-<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_14.png" width="300" />
-
 
 # Some classical icons related to Pagmo
 
