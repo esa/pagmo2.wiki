@@ -1,4 +1,4 @@
-# Fabio Annecchini's preliminary Logo designs
+# Fabio Annecchini's preliminary Logo proposals
 
 <img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v0.png" width="300" />
 <img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v1.png" width="300" />
