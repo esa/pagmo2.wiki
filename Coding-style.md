@@ -11,6 +11,8 @@ While developing use this line to format your code before committing. (use it fr
 
 ```git ls-files | grep -E "\.(in|h|hpp|cpp)$" | grep -vE "external" | xargs clang-format -i```
 
+Alternatively, clang-format is supported as a plugin by many modern editors (e.g., Sublime, Atom, VS Code, etc.).
+
 Code formatting (Python)
 ------------------------
 The python code in pygmo follows the PEP8 standard
