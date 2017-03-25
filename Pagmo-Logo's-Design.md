@@ -1,4 +1,4 @@
-We asked a professional designer to help with the creation of a new branding for pagmo. These pages contain the iterations made on the proposal to reach the final result.
+We asked a professional designer (Fabio Annecchini) to help with the creation of a new branding for pagmo. These pages contain the iterations made on the proposal to reach the final result.
 
 # Fabio Annecchini's preliminary Logo proposals
 
