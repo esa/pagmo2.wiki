@@ -1,4 +1,4 @@
-![Alt attribute text Here](../images/pygmo_logo_v0.png)
+![Alt attribute text Here](images/pygmo_logo_v0.png)
 ![Alt attribute text Here](../images/pygmo_logo_v1.png)
 ![Alt attribute text Here](../images/pygmo_logo_v2.png)
 ![Alt attribute text Here](../images/pygmo_logo_v3.png)
