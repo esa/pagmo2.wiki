@@ -1,18 +1,16 @@
 # Preliminary Logo proposals
 
-<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v0.png" width="300" />
-<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v1.png" width="300" />
-<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v2.png" width="300" />
-<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v3.png" width="300" />
-<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v4.png" width="300" />
-<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v5.png" width="300" />
-<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v6.png" width="300" />
-<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v7.png" width="300" />
-<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v8.png" width="300" />
-<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v9.png" width="300" />
-<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v10.png" width="300" />
-<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pygmo_logo_v11.png" width="300" />
-
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_02.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_03.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_04.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_05.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_06.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_07.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_08.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_09.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_10.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_11.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/Pygmo_12.png" width="300" />
 
 # Some classical icons related to Pagmo
 
