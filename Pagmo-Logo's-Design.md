@@ -7,3 +7,14 @@
 ![Alt attribute text Here](../images/pygmo_logo_v6.png)
 ![Alt attribute text Here](../images/pygmo_logo_v7.png)
 ![Alt attribute text Here](../images/pygmo_logo_v8.png)
+
+<table>
+<tr>
+<td><img src=”../images/pygmo_logo_v0.png” /></td>
+<td><img src=”../images/pygmo_logo_v0.png” /></td>
+</tr>
+<tr>
+<td><img src=”../images/pygmo_logo_v0.png” /></td>
+<td><img src=”../images/pygmo_logo_v0.png” /></td>
+</tr>
+</table>
