@@ -11,5 +11,7 @@
 # Some classical icons related to Pagmo
 
 <img src="http://az616578.vo.msecnd.net/files/2016/09/26/636104905812273029522410039_evolution-005.jpg" width="300" />
+Evolution
 
 <img src="http://www.valltechnologies.com/wp-content/uploads/2015/10/network.png" width="200" />
+Networks
