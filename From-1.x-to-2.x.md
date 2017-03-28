@@ -23,7 +23,9 @@ In the following section we list the main differences in the overall design of t
 
 # Type Erasure
 
-https://www.youtube.com/watch?v=QGcVXgEVMJg
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=QGcVXgEVMJg
+" target="_blank"><img src="http://img.youtube.com/vi/QGcVXgEVMJg/0.jpg" 
+alt="type_erasure_poly" width="240" height="180" border="10" /></a>
 
 In PaGMO 2.x the polymorphic behavior of objects, e.g. a mathematical programming problem or an evolutionary algorithm, is achieved using the technique called type-erasure. The reason behind this choice is to free the user from the need to use / understand pointer semantics and clone methods. Let us see this as a concrete example from the user point of view. Lets create an ``std::vector`` of algorithms:
 * PaGMO 1.x: 
