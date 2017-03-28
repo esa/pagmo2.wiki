@@ -99,4 +99,4 @@ While In PaGMO 1.x we developed in c++ without caring what the python API would 
  * pagmo 2.0 uses a superior continuous integration chain ensuring compilation and unit tests pass in all platforms (64-32 bits) win linux osx
  * You can now implement gradients and hessians for your problem and have pagmo pass the information to the algorithm that care.
  * Thanks to ``dill`` you can define problems in one machine and send them around in a cluster.
- * Documentation is kept up to date and is more complete.
+ * Documentation is kept up to dat, is more complete and code snippets a guaranteed to be correct thanks to aphinx docutils extension.
