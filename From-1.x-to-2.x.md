@@ -23,10 +23,6 @@ In the following section we list the main differences in the overall design of t
 
 # Type Erasure
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=QGcVXgEVMJg
-" target="_blank"><img src="http://img.youtube.com/vi/QGcVXgEVMJg/0.jpg" 
-alt="type_erasure_poly" width="240" height="180" border="10" /></a>
-
 In PaGMO 2.x the polymorphic behavior of objects, e.g. a mathematical programming problem or an evolutionary algorithm, is achieved using the technique called type-erasure. The reason behind this choice is to free the user from the need to use / understand pointer semantics and clone methods. Let us see this as a concrete example from the user point of view. Lets create an ``std::vector`` of algorithms:
 * PaGMO 1.x: 
 
@@ -46,6 +42,13 @@ algos.emplace_back(de{gen,0.9,0.9,3});
 The new syntax (curly braces apart) makes use of the class ``pagmo::algorithm`` to erase the type of ``pagmo::de``. In PaGMO 2.x any user developed algorithm (UDA) can be seen having the same type: algorithm. The same holds for other polymorphic classes: how cool is that :) !
 
 This comes, of course, at a cost which, though, is not "paid" by the user: the code implementing polymorphism is somehow less intuitive as we are not using familiar concepts such as inheritance. The type-erasure technique we used is similar to what, in C++17, will be the ``std::any`` functionality, to which we added several features specific to our application.
+
+See the great video "Better Code: Runtime Polymorphism - Sean Parent" explaining how and why to obtain the
+polymorphic behaviour of objects using type erasure.
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=QGcVXgEVMJg
+" target="_blank"><img src="http://img.youtube.com/vi/QGcVXgEVMJg/0.jpg" 
+alt="type_erasure_poly" width="240" height="180" border="10" /></a>
 
 # Some Template Meta-Programming
 To allow the user to implement his own problem, algorithm etc.. PaGMO 2.x does not require anymore that his class inherits from some base class. The user can implement his own independent class / struct as long as he provides there a certain set of methods (or, in the meta-programming jargon, as long as the class / struct models a certain *concept*). To detect whether some class has or has not some method type_traits have been defined exploiting the sfinae rules as "commonly" done in template meta programming. The user does not have to care about this, though, he only needs to know how to implement, say an algorithm:
