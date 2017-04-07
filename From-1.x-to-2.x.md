@@ -18,6 +18,7 @@ while PaGMO 2.0 is:
  * Covered by unit tests to the largest possible extent
  * Using continuous integration CI in linux and windows from the very beginning (gcc, clang and MSVC compilers)
  * Offering a superior python experience when it comes to implementing UDAs and UDPs (user-defined problems and user-defined algorithms)
+ * Fully integrated with NumPy on the Python side
 
 In the following section we list the main differences in the overall design of the code base stemming from the above discussion.
 
@@ -108,3 +109,4 @@ While In PaGMO 1.x we developed in c++ without caring what the python API would 
  * You can now implement gradients and hessians for your problem and have pagmo pass the information to the algorithm that care.
  * Thanks to ``dill`` you can define problems in one machine and send them around in a cluster.
  * Documentation is kept up to dat, is more complete and code snippets a guaranteed to be correct thanks to sphinx docutils extension.
+ * PaGMO "speaks" NumPy: decision vectors, fitnesses, candidate solutions, populations, etc. are all represented or converted seamlessly to/from NumPy arrays, thus improving PaGMO's interoperability with the scientific Python ecosystem
