@@ -5,6 +5,7 @@
 <img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pop.png" width="300" />
 <img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/archi.png" width="300" />
 <img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/migration.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/island.png" width="300" />
 
 # Synthesis of the best three
 <img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pagmo_logo1.png" width="300" />
