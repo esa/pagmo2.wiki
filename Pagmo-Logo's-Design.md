@@ -1,3 +1,11 @@
+# Icon set with gradient color
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pagmo_logo1.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/problem.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/algorithm.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pop.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/archi.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/migration.png" width="300" />
+
 # Synthesis of the best three
 <img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pagmo_logo1.png" width="300" />
 <img src="https://raw.githubusercontent.com/wiki/esa/pagmo2/images/pagmo_logo2.png" width="300" />
