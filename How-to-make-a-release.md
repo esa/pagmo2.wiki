@@ -16,4 +16,4 @@ Step-by-step instructions
 Pitfalls
 --------
 
-* Do **not** tag a release in correspondence of a commit which skips the CI services (i.e., if it contains ``[skip ci]``, ``[skip appveyor]``, etc.). Doing so will prevent the CI from running, and no packages will be produced for the new pagmo version.
+* Do **not** tag a release in correspondence of a commit which skips the CI services (i.e., if the commit message contains ``[skip ci]``, ``[skip appveyor]``, etc.). Doing so will prevent the CI from running, and no packages will be produced for the new pagmo version.
