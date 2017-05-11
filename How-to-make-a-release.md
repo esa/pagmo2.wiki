@@ -1,7 +1,9 @@
 Step-by-step instructions
 =========================
 
-* Make sure the pagmo version number is set to the correct value. The version number is at the top of the root ``CMakeLists.txt`` file, where it reads something like ``project(pagmo VERSION 2.0)``. If the version number is not the correct one, rectify it and **commit and push** the changes to the pagmo repository.
+* Make sure the pagmo version number is set to the correct value. The version number is at the top of the root ``CMakeLists.txt`` file, where it reads something like ``project(pagmo VERSION 2.0)``. If the version number is not the correct one, rectify it and **commit and push** the changes to the pagmo repository. Although it's tempting, **DO NOT** ``[skip ci]`` in the commit (see the pitfalls section below).
+
+* Make sure the ``doc/sphinx/changelog.rst`` file is up to date, and that the section title for the new release contains the correct date (e.g., "2.2 (unreleased)" is **not** ok, fix it with the appropriate date: "2.2 (2017-05-12)"). If you had to modify the changelog, **commit and push** the changes to the pagmo repository before doing anything else. Although it's tempting, **DO NOT** ``[skip ci]`` in the commit (see the pitfalls section below).
 
 * Create a new release via the webpage https://github.com/esa/pagmo2/releases. It is **very** important that the "Tag version" field in the new release form starts with a ``v``. That is, if you are releasing version ``2.3.4``, the "Tag version" field **must** read ``v2.3.4``. Also, there must be at least one major and one minor version number in the release number (e.g., ``2.3``, ``2.3.4``, ``2.3.4.5`` are all fine, ``3`` is not :) )
 
