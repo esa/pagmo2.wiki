@@ -100,13 +100,13 @@ While In PaGMO 1.x we developed in c++ without caring what the python API would 
 # Why should I move to PaGMO 2.0?
 
  * The old pagmo 1.0 will no longer be supported / maintained
- * PaGMO 2.0 installation process is less painful (``pip install pygmo`` in python or just use the headers, no library in c++)
+ * PaGMO 2.0 installation process is straight forward (``pip install pygmo`` or ``conda install pygmo`` in python or just use the headers, no library in c++)
  * PaGMO algorithms now all have a ``get_log()`` allowing to look what happens during evolves
  * pygmo 2.0 multiprocessing works in windows, linux and osx
  * slowly all features in PaGMO 1.0 will also be available in PaGMO 2.0 (help to implement/transfer them is always wanted)
  * You can implement problems and algorithms in python and be sure not to create nasty crashes with meta-problems / meta-algorithms
  * pagmo 2.0 uses a superior continuous integration chain ensuring compilation and unit tests pass in all platforms (64-32 bits) win linux osx
  * You can now implement gradients and hessians for your problem and have pagmo pass the information to the algorithm that care.
- * Thanks to ``dill`` you can define problems in one machine and send them around in a cluster.
+ * Thanks to ``cloudpickle`` you can define problems in one machine and send them around in a cluster.
  * Documentation is kept up to dat, is more complete and code snippets a guaranteed to be correct thanks to sphinx docutils extension.
  * PaGMO "speaks" NumPy: decision vectors, fitnesses, candidate solutions, populations, etc. are all represented or converted seamlessly to/from NumPy arrays, thus improving PaGMO's interoperability with the scientific Python ecosystem
