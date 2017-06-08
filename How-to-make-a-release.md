@@ -1,7 +1,7 @@
 Step-by-step instructions
 =========================
 
-* Make sure the pagmo version number is set to the correct value. The version number is at the top of the root ``CMakeLists.txt`` file, where it reads something like ``project(pagmo VERSION 2.0)``. If the version number is not the correct one, rectify it and **commit and push** the changes to the pagmo repository. Although it's tempting, **DO NOT** ``[skip ci]`` in the commit (see the pitfalls section below).
+* Make sure the pagmo version number is set to the correct value. The version number is at the top of the root ``CMakeLists.txt`` file, in the variable ``PAGMO_PROJECT_VERSION``. If the version number is not the correct one, rectify it and **commit and push** the changes to the pagmo repository. Although it's tempting, **DO NOT** ``[skip ci]`` in the commit (see the pitfalls section below).
 
 * Make sure the ``doc/sphinx/changelog.rst`` file is up to date, and that the section title for the new release contains the correct version & date (e.g., "2.2 (unreleased)" is **not** ok, fix it with the appropriate date: "2.2 (2017-05-12)"). If you had to modify the changelog, **commit and push** the changes to the pagmo repository before doing anything else. Although it's tempting, **DO NOT** ``[skip ci]`` in the commit (see the pitfalls section below).
 
