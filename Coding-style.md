@@ -10,6 +10,7 @@ All code in PaGMO must be formatted using clang-format. So you are not allowed t
 While developing use this line to format your code before committing. (use it from the pagmo2 dir)
 
 ```git ls-files | grep -E "\.(in|h|hpp|cpp)$" | grep -vE "external" | xargs clang-format -i```
+
 ```find ./ -iname '*.py'|xargs autopep8 -i ```
 
 Alternatively, clang-format is supported as a plugin by many modern editors (e.g., Sublime, Atom, VS Code, etc.).
