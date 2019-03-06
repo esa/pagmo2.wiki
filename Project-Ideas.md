@@ -1,0 +1,3 @@
+# Ant Colony Optimization and solar sailing
+
+This project idea is about coding a new User Defined Algorithm called ```gaco```. This should be a generalize ant colony optimization algorithm based on the wor ...
