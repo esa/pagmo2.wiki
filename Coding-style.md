@@ -5,19 +5,21 @@ possibilities that this standard introduced.
 
 Code formatting (C++)
 ---------------------
-All code in PaGMO must be formatted using clang-format. So you are not allowed to decide on stuff like spaces or tabs, where do I like my curly braces etc. Everything is decided for you by clang-format
+All code in PaGMO must be formatted using clang-format. So you are not allowed to decide on stuff like spaces or tabs, where do I like my curly braces etc. Everything is decided for you by clang-format.
 
-While developing use this line to format your code before committing. (use it from the pagmo2 dir)
+clang-format is installed as part of the LLVM toolchain, and it is available on most operating systems from a variety of package managers. clang-format plugins are available for most popular text editors (vi, emacs, atom, vscode, etc.). Note that the ``.clang-format`` config files resides in the root of the pagmo source tree.
 
-```git ls-files | grep -E "\.(in|h|hpp|cpp)$" | grep -vE "external" | xargs clang-format -i```
+Alternatively, you can manually run clang-format on the pagmo source files that you are editing:
 
-```find ./ -iname '*.py'|xargs autopep8 -i ```
+```console
+$ clang-format -i filename.hpp
+```
 
-Alternatively, clang-format is supported as a plugin by many modern editors (e.g., Sublime, Atom, VS Code, etc.).
+The command should be run from the root of pagmo's source tree.
 
 Code formatting (Python)
 ------------------------
-The python code in pygmo follows the PEP8 standard
+The python code in pygmo follows the PEP8 standard. Many popular editors support automatic linting of Python source files according to PEP8, either natively or with external plugins. You can also use the ``autopep8`` utility manually from the command line, if you prefer.
 
 Class style
 -----------
