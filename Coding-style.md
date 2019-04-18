@@ -7,7 +7,7 @@ Code formatting (C++)
 ---------------------
 All code in PaGMO must be formatted using clang-format. So you are not allowed to decide on stuff like spaces or tabs, where do I like my curly braces etc. Everything is decided for you by clang-format.
 
-clang-format is installed as part of the LLVM toolchain, and it is available on most operating systems from a variety of package managers. clang-format plugins are available for most popular text editors (vi, emacs, atom, vscode, etc.). Note that the ``.clang-format`` config files resides in the root of the pagmo source tree.
+clang-format is installed as part of the LLVM toolchain, and it is available on most operating systems from a variety of package managers. clang-format plugins are available for most popular text editors (vi, emacs, atom, vscode, etc.). Note that pagmo's ``.clang-format`` config file resides in the root of the source tree.
 
 Alternatively, you can manually run clang-format on the pagmo source files that you are editing:
 
