@@ -86,9 +86,6 @@ struct null_algorithm
         void serialize(Archive &ar){}
 };
 ```
-# A header only library
-PaGMO is an open source project and makes use of quite some templates, as a consequence getting rid of the library complexity seemed like an obvious choice. Once again compile time is thus increased for the user, but we deemed this as an appropriate cost to pay.
-
 # Fewer Namespaces
 In PaGMO 2.x the use of namespaces has been greatly reduced. Infact, apart from the main pagmo namespace, there are no additional ones the user should care about. After all, if the std library has only ```std::```, we doubted that pagmo needed more.
 " C++ namespaces were not intended to be a design mechanism - they are there simply to prevent name clashes. You really don't want or need to use nested namespaces in 99.99% of situations.
@@ -100,7 +97,7 @@ While In PaGMO 1.x we developed in c++ without caring what the python API would 
 # Why should I move to PaGMO 2.0?
 
  * The old pagmo 1.0 will no longer be supported / maintained
- * PaGMO 2.0 installation process is straight forward (``pip install pygmo`` or ``conda install pygmo`` in python or just use the headers, no library in c++)
+ * PaGMO 2.0 installation process is straight forward
  * PaGMO algorithms now all have a ``get_log()`` allowing to look what happens during evolves
  * pygmo 2.0 multiprocessing works in windows, linux and osx
  * slowly all features in PaGMO 1.0 will also be available in PaGMO 2.0 (help to implement/transfer them is always wanted)
