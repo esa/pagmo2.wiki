@@ -14,6 +14,11 @@ More about [pagmos capabilities](https://esa.github.io/pagmo2/overview.html).
 
 Pagmo received a [major update](https://github.com/esa/pagmo2/wiki/From-1.x-to-2.x) (from veresion 1.x to 2.x) in the recent years, which included a complete recoding in modern C++11 (with some features from C++14/17). Our new codebase makes it much easier to extend pagmo and covers already all core features of the - no longer supported - [previous version](https://github.com/esa/pagmo). However, some legacy features still require porting and many new ideas have emerged within this process.
 
+Before the update, pagmo was already selected twice for the Google Summer of Code:
+
+* [GSoC2013](https://github.com/esa/pagmo/wiki/GSoC-2013)
+* [GSoC2015](https://github.com/esa/pagmo/wiki/GSoC-2015)
+
 We welcome motivated students, who would like to become part of our development team and like to help us making pagmo even better. If you are interested, you can find general information and some of our project ideas below.
 
 # General prerequisites
