@@ -52,3 +52,43 @@ Lastly, you may want to have a look at the scientific references that we have in
 # Project ideas
 
 ## Quality indicators for multi-objective optimization
+
+**Background:** Multi-objective optimization problems arise frequently as the result of design optimization: 
+
+* the car should be lightweight but also robust
+* the notebook should have a high performance but also conserve battery
+* the spacecraft should reach its destination orbit as fast as possible by spending as little fuel as possible
+
+These examples highlight a common issue: designers often want multiple objectives to be optimal at the same time. As those objectives usually _conflict_ with each other, optimal trade-off solutions are searched, where one of the objectives may not be improved without sacrificing another objective (see: [Pareto efficiency](https://en.wikipedia.org/wiki/Pareto_efficiency)).
+
+Pagmo is capable of multi-objective optimization (see [Tutorial](https://esa.github.io/pygmo2/tutorials/moo.html)) by deploying specific multi-objective algorithms like [NSGA-II](https://esa.github.io/pagmo2/docs/cpp/algorithms/nsga2.html) or [MOEA/D](https://esa.github.io/pagmo2/docs/cpp/algorithms/moead.html#classpagmo_1_1moead). 
+
+**Project Details:** This project is about enhancing the [multi-objective features](https://esa.github.io/pagmo2/docs/cpp/utils/multi_objective.html) of pagmo by the use of **quality indicators**.
+
+The main goal is to refactor and extend the hypervolume computation capabilities of pagmo, which have been ported from the legacy version but are incomplete and require an update. The hypervolume, while relatively simple to understand, is tricky to compute and might pose a challenge when it comes to speed.
+
+Moreover, alternative quality indicators should be implemented as they are useful building blocks for multi-objective algorithms and helpful performance assessment tools. Indicators of particular interest are:
+
+* inverted generational distance, inverted generational distance+ [1]
+* additive epsilon indicator [2]
+* R-indicators (R2) [3]
+* (empirical) attainment function [4]
+
+Additionally, new visualization methods like ([parallel cooordinates](https://en.wikipedia.org/wiki/Parallel_coordinates), [radar plots](https://en.wikipedia.org/wiki/Radar_chart), [Andrew curves](https://en.wikipedia.org/wiki/Andrews_plot), etc.) shall be added to pygmo to aid visual inspection of solution sets.
+
+The student job will be to implement as many of the above listed features as possible. Additional features to expand the multi-objective capabilities can be discussed with the mentor. As quality indicators are at the core of many algorithms, the implementation needs to be reliable, fast, well tested and thoroughly documented. Part of the project will also be devoted to bench-marking the performance of the different quality indicators and potential combinations.
+
+**Desired skills:** C++, Python, Ability to think and code in at least n dimensions without getting nauseous
+
+**Mentors:** Marcus Märtens, Dario Izzo
+
+**References:**
+
+[1] Hisao Ishibuchi, Hiroyuki Masuda, Yuki Tanigaki, and Yusuke Nojima. Modified Distance Calculation in Generational Distance and Inverted Generational Distance. In Antonio Gaspar-Cunha, Carlos Henggeler Antunes, and Carlos Coello Coello, editors, Evolutionary Multi-Criterion Optimization, 8th International Conference, EMO 2015, pages 110–125.
+Springer. Lecture Notes in Computer Science Vol. 9019, Guimaraes, Portugal, March 29 - April 1 2015
+
+[2] Eckart Zitzler, Lothar Thiele, Marco Laumanns, Carlos M. Fonseca, and Viviane Grunert da Fonseca. Performance Assessment of Multiobjective Optimizers: An Analysis and Review. IEEE Transactions on Evolutionary Computation, 7(2):117–132, April 2003.
+
+[3] Dimo Brockhoff, Tobias Wagner, and Heike Trautmann. On the Properties of the R2 Indicator. In 2012 Genetic and Evolutionary Computation Conference (GECCO’2012), pages 465–472, Philadelphia, USA, July 2012. ACM Press. ISBN: 978-1-4503-1177-9.
+
+[4] Carlos M. Fonseca, Viviane Grunert Da Fonseca, Luis Paquete Exploring the Performance of Stochastic Multiobjective Optimisers with the Second-Order Attainment Function, EMO (2005)
