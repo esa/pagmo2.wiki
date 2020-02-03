@@ -38,9 +38,9 @@ In case pagmo is selected as a mentoring organization for GSoC2020, we will sele
 
 As an applicant, we recommend to try out pagmo by [installing pygmo](https://esa.github.io/pygmo2/) first, as this is the most common way how our software is used for science and production. You could run for example some of our tutorials either in [Python](https://esa.github.io/pygmo2/tutorials/tutorials.html) or [C++](https://esa.github.io/pagmo2/docs/cpp/tutorials/cpp_tut.html) to understand what this software is about. Play with it and try to solve some of our optimization problems!
 
-Next step would be to check out our codebases for [pagmo](https://github.com/esa/pagmo2)/[pygmo](https://github.com/esa/pygmo2) on github, including our coding guidelines.
+Next step would be to check out our codebases for [pagmo](https://github.com/esa/pagmo2)/[pygmo](https://github.com/esa/pygmo2) on github, including our [coding guidelines](https://github.com/esa/pagmo2/wiki/Coding-style).
 
-Interaction with the development community before, during and after the actual project duration is one of the key element of success for all projects. We invite you to say hello to us in our GSoC2020 channel on gitter.im. If you want to prove your skills to us, you are also welcome to propose and implement small additions to pagmo or tackle some of our open issues together with us.
+Interaction with the development community before, during and after the actual project duration is one of the key element of success for all projects. We invite you to say hello to us in our GSoC2020 channel on [gitter.im](https://gitter.im/esa/pagmo). If you want to prove your skills to us, you are also welcome to propose and implement small additions to pagmo or tackle some of our open issues ([pagmo](https://github.com/esa/pagmo2/issues)/[pygmo](https://github.com/esa/pygmo2/issues)) together with us.
 
 Lastly, you may want to have a look at the scientific references that we have included for each project, but you do not need to be too concerned about it: our mentors are all qualified scientific programmers/researchers that are well versed within the field. They are willing to bring people into the science of optimization/evolutionary computation, doing their best to make pagmo/pygmo programming a rewarding experience also from the scientific point of view.
 
