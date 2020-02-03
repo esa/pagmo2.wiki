@@ -73,6 +73,7 @@ The second part is about implementing new quality indicators into pagmo, that ha
 * additive epsilon indicator [2]
 * R-indicators (R2) [3]
 * (empirical) attainment function [4]
+* averaged Hausdorff-distance [5]
 
 Additionally, new visualization methods like ([parallel cooordinates](https://en.wikipedia.org/wiki/Parallel_coordinates), [radar plots](https://en.wikipedia.org/wiki/Radar_chart), [Andrew curves](https://en.wikipedia.org/wiki/Andrews_plot), etc.) shall be added to pygmo to aid visual inspection of solution sets.
 
@@ -92,3 +93,5 @@ Springer. Lecture Notes in Computer Science Vol. 9019, Guimaraes, Portugal, Marc
 > [3] Dimo Brockhoff, Tobias Wagner, and Heike Trautmann. On the Properties of the R2 Indicator. In 2012 Genetic and Evolutionary Computation Conference (GECCO’2012), pages 465–472, Philadelphia, USA, July 2012. ACM Press. ISBN: 978-1-4503-1177-9.
 
 > [4] Carlos M. Fonseca, Viviane Grunert Da Fonseca, Luis Paquete Exploring the Performance of Stochastic Multiobjective Optimisers with the Second-Order Attainment Function, EMO (2005)
+
+> [5]  Oliver Schutze, Xavier Esquivel, Adriana Lara, and Carlos A. Coello Coello. Using the Averaged Hausdorff Distance as a Performance Measure in Evolutionary Multiobjective Optimization. IEEE Transactions on Evolutionary Computation, 16(4):504–522, August 2012.
