@@ -78,7 +78,7 @@ Additionally, new visualization methods like ([parallel cooordinates](https://en
 
 The student job will be to implement as many of the above listed features as possible. Additional features to expand the multi-objective capabilities can be discussed with the mentor. As quality indicators are at the core of many algorithms, the implementation needs to be reliable, fast, well tested and thoroughly documented. Part of the project will also be devoted to bench-marking the performance of the different quality indicators and potential combinations.
 
-**Desired skills:** C++, Python, Ability to think and code in at least n dimensions without getting nauseous
+**Desired skills:** C++, Python, ability to think and code in at least n dimensions (without getting dizzy)
 
 **Mentors:** Marcus Märtens, Dario Izzo
 
