@@ -65,9 +65,9 @@ Pagmo is capable of multi-objective optimization (see [Tutorial](https://esa.git
 
 **Project Details:** This project is about enhancing the [multi-objective features](https://esa.github.io/pagmo2/docs/cpp/utils/multi_objective.html) of pagmo by the use of **quality indicators**.
 
-The main goal is to refactor and extend the hypervolume computation capabilities of pagmo, which have been ported from the legacy version but are incomplete and require an update. The hypervolume, while relatively simple to understand, is tricky to compute and might pose a challenge when it comes to speed.
+The project consists of two parts: the first part is about refactoring and extending the hypervolume computation capabilities of pagmo, which have been ported from the legacy version, but are currently incomplete and require some _modernization_. The computation of the hypervolume, while it is relatively simple to understand, can be fairly tricky in practice, as a high computational speed is desired.
 
-Moreover, alternative quality indicators should be implemented as they are useful building blocks for multi-objective algorithms and helpful performance assessment tools. Indicators of particular interest are:
+The second part is about implementing new quality indicators into pagmo, that have not been there before. Having a variety of quality indicators at disposal is very useful, as they are frequently deployed as building blocks for multi-objective algorithms and are helpful in quality assessment. Indicators of particular interest are:
 
 * inverted generational distance, inverted generational distance+ [1]
 * additive epsilon indicator [2]
@@ -76,7 +76,7 @@ Moreover, alternative quality indicators should be implemented as they are usefu
 
 Additionally, new visualization methods like ([parallel cooordinates](https://en.wikipedia.org/wiki/Parallel_coordinates), [radar plots](https://en.wikipedia.org/wiki/Radar_chart), [Andrew curves](https://en.wikipedia.org/wiki/Andrews_plot), etc.) shall be added to pygmo to aid visual inspection of solution sets.
 
-The student job will be to implement as many of the above listed features as possible. Additional features to expand the multi-objective capabilities can be discussed with the mentor. As quality indicators are at the core of many algorithms, the implementation needs to be reliable, fast, well tested and thoroughly documented. Part of the project will also be devoted to bench-marking the performance of the different quality indicators and potential combinations.
+The students task will be to implement as many of the above listed features as possible. Additional features to expand the multi-objective capabilities can be discussed with the mentor. Since quality indicators are at the core of many algorithms, the implementations need to be reliable, fast, well tested and thoroughly documented. Part of the project will also be devoted to bench-marking the performance of the different quality indicators and their potential combinations.
 
 **Desired skills:** C++, Python, ability to think and code in at least n dimensions (without getting dizzy)
 
