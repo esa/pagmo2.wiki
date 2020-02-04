@@ -23,6 +23,7 @@ Pagmo received a [major update](https://github.com/esa/pagmo2/wiki/From-1.x-to-2
 
 Before the update, pagmo was already selected twice for the Google Summer of Code:
 
+* [GSoC2010]
 * [GSoC2013](https://github.com/esa/pagmo/wiki/GSoC-2013)
 * [GSoC2015](https://github.com/esa/pagmo/wiki/GSoC-2015)
 
