@@ -20,9 +20,9 @@ If you have any questions regarding any of the proposed projects or PaGMO/PyKEP 
     </td>
     <td>
       <ul>
-        <li> Newtonian mechanics </li>
+        <li> Classical mechanics </li>
         <li> Optimization metaheuristics </li>
-        <li> PaGMO codebase in general </li>
+        <li> pagmo codebase in general </li>
       </ul>
     </td>
 
@@ -48,7 +48,7 @@ If you have any questions regarding any of the proposed projects or PaGMO/PyKEP 
       <ul>
         <li> Hypervolumes and why they are awesome </li>
         <li> Multi-objective optimization </li>
-        <li>How to brew a perfect green tea</li>
+        <li> How to brew a perfect green tea </li>
       </ul>
     </td>
   </tr>
