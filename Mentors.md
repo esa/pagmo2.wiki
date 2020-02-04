@@ -54,3 +54,28 @@ If you have any questions regarding any of the proposed projects or PaGMO/PyKEP 
     </td>
   </tr>
 </table>
+
+## Francesco Biscani
+<table border=0px>
+  <tr border=0px>
+    <td rowspan="2" width=200px><img src="http://www.esa.int/gsp/ACT/images/about/south_park/WHO_FBI(HI).gif" title="Francesco Biscani" width=180px  /></td>
+    <td width=250px> Contact me:</td>
+    <td width=250px> Ask me about:</td>
+  </tr>
+  <tr border=0px>
+    <td>
+      <ul>
+        <li> gitter: bluescarni </li>
+        <li> Email: </li>
+        <li> Skype: </li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li> C++ and Python (this person is a living compiler)</li>
+        <li> Deepest parts of Pagmo Code </li>
+        <li> Planetary motions </li>
+      </ul>
+    </td>
+  </tr>
+</table>
