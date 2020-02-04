@@ -48,7 +48,6 @@ If you have any questions regarding any of the proposed projects or PaGMO/PyKEP 
       <ul>
         <li> Hypervolumes and why they are awesome </li>
         <li> Multi-objective optimization </li>
-        <li> Where to find XYZ in the source code </li>
         <li>How to brew a perfect green tea</li>
       </ul>
     </td>
