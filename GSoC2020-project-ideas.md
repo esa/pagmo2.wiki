@@ -112,9 +112,9 @@ Springer. Lecture Notes in Computer Science Vol. 9019, Guimaraes, Portugal, Marc
 * https://platypus.readthedocs.io/en/latest/
 * https://docs.scipy.org/doc/scipy/reference/tutorial/optimize.html
 
-These examples are all in pure python, bu also C++ projects exist and can be proposed for consideration.
+These examples are all in pure python (thus contributing to pygmo code base), but also C++ projects exist and can be proposed for our consideration.
 
-**Project Details:** This project is about answering to the community need to have more solvers available as shipped UDAs in pagmo/pygmo. The opened issues [#77](/esa/pagmo2/issues/77), [#356](/esa/pagmo2/issues/356), [#362](/esa/pagmo2/issues/362) are, for example, related.
+**Project Details:** This project is based in answering to the community need to have more solvers available as shipped UDAs (User Defined Algorithm) in pagmo/pygmo. The opened issues [#77](/esa/pagmo2/issues/77), [#356](/esa/pagmo2/issues/356), [#362](/esa/pagmo2/issues/362) are, for example, related.
 
 Wrapping new third party solvers requires 
 
@@ -124,7 +124,7 @@ Wrapping new third party solvers requires
 4) to test the functionality (beyond unit tests also performing some algoritmic performance tests).
 5) to write docs and tutorials on the new UDAs.
 
-In the course of the project we expect, at a  minimum, Platypus and Scipy algorithms to be interfaced, plus a few proposals form the student. 
+In the course of the project we expect, at a  minimum, Platypus and Scipy algorithms to be interfaced, plus a few proposals form the student, possibly including C++ code.
 
 **Desired skills:** C++, Python, ability to think and code in at least n dimensions (without getting dizzy)
 
