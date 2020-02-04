@@ -1,3 +1,10 @@
+- [Introduction](#introduction)
+- [General prerequisites](#general-prerequisites)
+- [Candidate selection](#candidate-selection)
+- [Project ideas](#project-ideas)
+  * [Quality indicators for multi-objective optimization](#quality-indicators-for-multi-objective-optimization)
+  * [Interfacing to third party solvers via UDAs](#interfacing-to-third-party-solvers-via-udas)
+
 # Introduction
 
 Pagmo is a C++ scientific library for massively parallel optimization. It is built around the idea of providing a unified interface to optimization algorithms and problems, and to make their deployment in massively parallel environments easy. Started 2006 as a passion project of researchers at the European Space Agency (ESA), pagmo originated as a tool for optimizing trajectories, but its capabilities are far more general. Some of pagmos key features are
@@ -95,3 +102,20 @@ Springer. Lecture Notes in Computer Science Vol. 9019, Guimaraes, Portugal, Marc
 > [4] Carlos M. Fonseca, Viviane Grunert Da Fonseca, Luis Paquete Exploring the Performance of Stochastic Multiobjective Optimisers with the Second-Order Attainment Function, EMO (2005)
 
 > [5]  Oliver Schutze, Xavier Esquivel, Adriana Lara, and Carlos A. Coello Coello. Using the Averaged Hausdorff Distance as a Performance Measure in Evolutionary Multiobjective Optimization. IEEE Transactions on Evolutionary Computation, 16(4):504–522, August 2012.
+
+## Interfacing to third party solvers via UDAs
+
+**Background:** A large number of open source projects offering optimization algorithms and metaheuristics have a decent maturity and could be interfaced to pagmo. 
+
+* https://github.com/fmfn/BayesianOptimization
+* https://stefan-endres.github.io/shgo/
+* https://platypus.readthedocs.io/en/latest/
+* https://docs.scipy.org/doc/scipy/reference/tutorial/optimize.html
+
+These examples are all in pure python, bu also C++ projects exist and can be proposed for consideration.
+
+**Project Details:** This project is about ...
+
+**Desired skills:** C++, Python, ability to think and code in at least n dimensions (without getting dizzy)
+
+**Mentors:** Dario Izzo, Francesco Biscani
