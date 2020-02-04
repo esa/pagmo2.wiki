@@ -114,7 +114,7 @@ Springer. Lecture Notes in Computer Science Vol. 9019, Guimaraes, Portugal, Marc
 
 These examples are all in pure python, bu also C++ projects exist and can be proposed for consideration.
 
-**Project Details:** This project is about answering to the community need to have more solvers available as shipped UDAs in pagmo/pygmo. The opened issues [#77](/user/project/issues/77), [#356](/user/project/issues/356), [#362](/user/project/issues/362) are, for example, related.
+**Project Details:** This project is about answering to the community need to have more solvers available as shipped UDAs in pagmo/pygmo. The opened issues [#77](/esa/pagmo2/issues/77), [#356](/esa/pagmo2/issues/356), [#362](/esa/pagmo2/issues/362) are, for example, related.
 
 Wrapping new third party solvers requires 
 
