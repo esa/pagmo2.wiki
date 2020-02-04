@@ -105,7 +105,7 @@ Springer. Lecture Notes in Computer Science Vol. 9019, Guimaraes, Portugal, Marc
 
 ## Interfacing to third party solvers via UDAs
 
-**Background:** A large number of open source projects offering optimization algorithms and metaheuristics have a decent maturity and could be interfaced to pagmo. 
+**Background:** A large number of open source projects offering optimization algorithms and metaheuristics have a decent maturity and can be interfaced to pagmo. 
 
 * https://github.com/fmfn/BayesianOptimization
 * https://stefan-endres.github.io/shgo/
@@ -114,7 +114,17 @@ Springer. Lecture Notes in Computer Science Vol. 9019, Guimaraes, Portugal, Marc
 
 These examples are all in pure python, bu also C++ projects exist and can be proposed for consideration.
 
-**Project Details:** This project is about ...
+**Project Details:** This project is about answering to the community need to have more solvers available as shipped UDAs in pagmo/pygmo. The opened issues [#77](/user/project/issues/77), [#356](/user/project/issues/356), [#362](/user/project/issues/362) are, for example, related.
+
+Wrapping new third party solvers requires 
+
+1) to agree on the wrapping API.
+2) to check that the third party code is maintained and distributed at a sufficient level to be considered trustworthy.
+3) to write the wrapping code so that corresponding pagmo UDAs are made available.
+4) to test the functionality (beyond unit tests also performing some algoritmic performance tests).
+5) to write docs and tutorials on the new UDAs.
+
+In the course of the project we expect, at a  minimum, Platypus and Scipy algorithms to be interfaced, plus a few proposals form the student. 
 
 **Desired skills:** C++, Python, ability to think and code in at least n dimensions (without getting dizzy)
 
