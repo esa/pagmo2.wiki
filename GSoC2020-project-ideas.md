@@ -2,9 +2,9 @@
 - [General prerequisites](#general-prerequisites)
 - [Candidate selection](#candidate-selection)
 - [Project ideas](#project-ideas)
-  * [Quality indicators for multi-objective optimization](#quality-indicators-for-multi-objective-optimization)
-  * [Interfacing to third party solvers via UDAs (Python)](#interfacing-to-third-party-solvers-via-udas-python)
-  * [Interfacing to third party solvers via UDAs (C++)](#interfacing-to-third-party-solvers-via-udas-C)
+  * [1 - Quality indicators for multi-objective optimization](#quality-indicators-for-multi-objective-optimization)
+  * [2 - Interfacing to third party solvers via UDAs (Python)](#interfacing-to-third-party-solvers-via-udas-python)
+  * [3 - Interfacing to third party solvers via UDAs (C++)](#interfacing-to-third-party-solvers-via-udas-C)
 
 # Introduction
 
