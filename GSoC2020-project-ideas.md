@@ -106,6 +106,7 @@ Springer. Lecture Notes in Computer Science Vol. 9019, Guimaraes, Portugal, Marc
 > [5]  Oliver Schutze, Xavier Esquivel, Adriana Lara, and Carlos A. Coello Coello. Using the Averaged Hausdorff Distance as a Performance Measure in Evolutionary Multiobjective Optimization. IEEE Transactions on Evolutionary Computation, 16(4):504–522, August 2012.
 
 ## Interfacing to third party solvers via UDAs (python)
+<img src="https://miro.medium.com/max/1618/1*6wykUbMfd2e1TSPr0gbagA.png" width="400"/>
 
 **Background:** A large number of open source projects offering optimization algorithms and metaheuristics have a decent maturity and can be interfaced to pygmo. 
 
@@ -134,13 +135,12 @@ In the course of the project we expect, at a  minimum, Platypus and Scipy algori
 **Mentors:** Dario Izzo, Francesco Biscani, Moritz v. Looz
 
 ## Interfacing to third party solvers via UDAs (C++)
-![NOMAD LOGO](https://www.gerad.ca/nomad/_images/Nomad.jpg)
+![image](https://www.gerad.ca/nomad/_images/Nomad.jpg)
 
 **Background:** A large number of open source projects offering optimization algorithms and metaheuristics have a decent maturity and can be interfaced to pagmo. 
 
 
 * https://github.com/montplaisir/nomad
-* https://platypus.readthedocs.io/en/latest/
 * https://www.coin-or.org/Bonmin/
 
 These examples are all in C/C++ (thus contributing to pagmocode base).
