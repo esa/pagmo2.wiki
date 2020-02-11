@@ -3,7 +3,8 @@
 - [Candidate selection](#candidate-selection)
 - [Project ideas](#project-ideas)
   * [Quality indicators for multi-objective optimization](#quality-indicators-for-multi-objective-optimization)
-  * [Interfacing to third party solvers via UDAs](#interfacing-to-third-party-solvers-via-udas)
+  * [Interfacing to third party solvers via UDAs](#interfacing-to-third-party-solvers-via-udas-(python))
+  * [Interfacing to third party solvers via UDAs](#interfacing-to-third-party-solvers-via-udas-(c++))
 
 # Introduction
 
