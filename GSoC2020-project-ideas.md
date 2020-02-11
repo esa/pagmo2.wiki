@@ -134,6 +134,7 @@ In the course of the project we expect, at a  minimum, Platypus and Scipy algori
 **Mentors:** Dario Izzo, Francesco Biscani, Moritz v. Looz
 
 ## Interfacing to third party solvers via UDAs (C++)
+![NOMAD LOGO](https://www.gerad.ca/nomad/_images/Nomad.jpg)
 
 **Background:** A large number of open source projects offering optimization algorithms and metaheuristics have a decent maturity and can be interfaced to pagmo. 
 
