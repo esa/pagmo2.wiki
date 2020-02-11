@@ -104,22 +104,19 @@ Springer. Lecture Notes in Computer Science Vol. 9019, Guimaraes, Portugal, Marc
 
 > [5]  Oliver Schutze, Xavier Esquivel, Adriana Lara, and Carlos A. Coello Coello. Using the Averaged Hausdorff Distance as a Performance Measure in Evolutionary Multiobjective Optimization. IEEE Transactions on Evolutionary Computation, 16(4):504–522, August 2012.
 
-## Interfacing to third party solvers via UDAs
+## Interfacing to third party solvers via UDAs (python)
 
-**Background:** A large number of open source projects offering optimization algorithms and metaheuristics have a decent maturity and can be interfaced to pagmo. 
+**Background:** A large number of open source projects offering optimization algorithms and metaheuristics have a decent maturity and can be interfaced to pygmo. 
 
 * https://github.com/fmfn/BayesianOptimization
 * https://stefan-endres.github.io/shgo/
 * https://platypus.readthedocs.io/en/latest/
 * https://docs.scipy.org/doc/scipy/reference/tutorial/optimize.html
 
-These examples are all in pure python (thus contributing to pygmo code base), some but some C++ projects also exist:
-
-* https://www.kthohr.com/optimlib.html.
-
+These examples are all in pure python (thus contributing to pygmo code base).
 More can be proposed for our consideration.
 
-**Project Details:** This project is based in answering to the community need to have more solvers available as shipped UDAs (User Defined Algorithm) in pagmo/pygmo. The opened issues [#77](/esa/pagmo2/issues/77), [#356](/esa/pagmo2/issues/356), [#362](/esa/pagmo2/issues/362) are, for example, related.
+**Project Details:** This project is based in answering to the community need to have more solvers available as shipped UDAs (User Defined Algorithm) in pygmo. The opened issues [#77](/esa/pagmo2/issues/77), [#356](/esa/pagmo2/issues/356), [#362](/esa/pagmo2/issues/362) are, for example, related.
 
 Wrapping new third party solvers requires 
 
@@ -129,8 +126,36 @@ Wrapping new third party solvers requires
 4) to test the functionality (beyond unit tests also performing some algoritmic performance tests).
 5) to write docs and tutorials on the new UDAs.
 
-In the course of the project we expect, at a  minimum, Platypus and Scipy algorithms to be interfaced, plus a few proposals form the student, possibly including C++ code.
+In the course of the project we expect, at a  minimum, Platypus and Scipy algorithms to be interfaced, plus a few proposals form the student.
 
-**Desired skills:** C++, Python, ability to think and code in at least n dimensions (without getting dizzy)
+**Desired skills:** Python, ability to think and code in at least n dimensions (without getting dizzy)
+
+**Mentors:** Dario Izzo, Francesco Biscani, Moritz v. Looz
+
+## Interfacing to third party solvers via UDAs (C++)
+
+**Background:** A large number of open source projects offering optimization algorithms and metaheuristics have a decent maturity and can be interfaced to pagmo. 
+
+
+* https://github.com/montplaisir/nomad
+* https://platypus.readthedocs.io/en/latest/
+* https://www.coin-or.org/Bonmin/
+
+These examples are all in C/C++ (thus contributing to pagmocode base).
+More can be proposed for our consideration.
+
+**Project Details:** This project is based in answering to the community need to have more solvers available as shipped UDAs (User Defined Algorithm) in pagmo. The opened issues [#77](/esa/pagmo2/issues/77), [#356](/esa/pagmo2/issues/356), [#362](/esa/pagmo2/issues/362) are, for example, related.
+
+Wrapping new third party solvers requires 
+
+1) to agree on the wrapping API.
+2) to check that the third party code is maintained and distributed at a sufficient level to be considered trustworthy.
+3) to write the wrapping code so that corresponding pagmo UDAs are made available.
+4) to test the functionality (beyond unit tests also performing some algoritmic performance tests).
+5) to write docs and tutorials on the new UDAs.
+
+In the course of the project we expect, at a  minimum, Nomad and Bonomin to be interfaced, plus a few proposals form the student, possibly including C++ code.
+
+**Desired skills:** C++, ability to think and code in at least n dimensions (without getting dizzy)
 
 **Mentors:** Dario Izzo, Francesco Biscani, Moritz v. Looz
