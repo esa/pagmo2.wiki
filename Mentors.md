@@ -1,7 +1,7 @@
 # pagmo/pygmo mentors
 
 We are the mentors of the PaGMO and PyKEP organization.
-If you have any questions regarding any of the proposed projects or PaGMO/PyKEP in general, feel free to talk to us on our [gitter channel](https://gitter.im/esa/pagmo)
+If you have any questions regarding any of the proposed projects or PaGMO/PyKEP in general, feel free to talk to us on our [gitter channel](https://gitter.im/esa/pagmo2)
 
 ## Dario Izzo
 <table border=0px>
