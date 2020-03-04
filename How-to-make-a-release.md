@@ -13,9 +13,9 @@ Step-by-step instructions
 
 * After the new release has been created, patiently wait for the CI builds to run. Also, double check the newly-created DOI on Zenodo (double check the authors especially)
 
-* The conda web bots will detect the presence of a new release of pagmo, and they will automatically open PRs to the feedstocks. If the pagmo conda recipe/scripts need updating (e.g., a new dependency has been added), you'll have to go the usual route of manually cloning the feedstock, applying the necessary changes, etc.
+* The conda web bots will detect the presence of a new release of pagmo, and they will automatically open a PR to the feedstock. If the pagmo conda recipe/scripts need updating (e.g., a new dependency has been added), you'll have to go the usual route of manually cloning the feedstock, applying the necessary changes, etc.
 
 Pitfalls
 --------
 
-* Do **not** tag a release in correspondence of a commit which skips the CI services (i.e., if the commit message contains ``[skip ci]``, ``[skip appveyor]``, etc.). Doing so will prevent the CI from running, and no packages will be produced for the new pagmo version.
+* Do **not** tag a release in correspondence of a commit which skips the CI services (i.e., if the commit message contains ``[skip ci]``, ``[skip appveyor]``, etc.). Doing so will prevent the CI from running.
